@@ -1,0 +1,8 @@
+# Rooms are explicitly declared before their rows
+room studio-a
+room studio-b
+booking studio-a workshop 09:00 10:00 10 15
+booking studio-a review 10:15 11:00 5 0
+closure studio-a maintenance 11:40 12:25
+booking studio-b interview 10:00 10:30 0 5
+closure studio-b inventory 10:32 11:00
